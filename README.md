@@ -19,7 +19,7 @@
 
 ## 🚀 About Me
 
-I'm a Full-Stack Developer with **6+ years of experience** building modern, scalable web applications and AI-powered solutions. I specialize in JavaScript, Python, and Ruby on Rails, developing responsive frontend experiences, robust backend services, and high-performance APIs. I've contributed to high-traffic applications serving **500K+ users**, improved frontend performance by **40%**, and optimized backend processing by **50%**. Alongside full-stack engineering, I'm passionate about Generative AI and Agentic AI, working with LLM integrations, RAG architectures, AI agents, tool calling, MCP, and intelligent workflow automation. I enjoy solving complex engineering challenges and turning ideas into reliable, production-ready software.
+I'm a Full-Stack Developer with **8+ years of experience** building modern, scalable web applications and AI-powered solutions. I specialize in JavaScript, Python, and Ruby on Rails, developing responsive frontend experiences, robust backend services, and high-performance APIs. I've contributed to high-traffic applications serving **500K+ users**, improved frontend performance by **40%**, and optimized backend processing by **50%**. Alongside full-stack engineering, I'm passionate about Generative AI and Agentic AI, working with LLM integrations, RAG architectures, AI agents, tool calling, MCP, and intelligent workflow automation. I enjoy solving complex engineering challenges and turning ideas into reliable, production-ready software.
 
 
 ## 🛠️ Technical Skills & Technology Stack
